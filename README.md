@@ -111,9 +111,3 @@ gradle/wrapper/ # 可复现的 Gradle Wrapper
 
 详细设计说明见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
-## 仓库整洁规范
-
-本机 SDK 配置、Gradle 缓存、IDE 文件、APK、签名密钥、截图和发布包均已通过 `.gitignore`
-排除。可安装的 APK 和发布说明应通过 GitHub Releases 发布，不应提交到源码仓库。
-
-完整发布检查清单见 [docs/RELEASING.md](docs/RELEASING.md)。
