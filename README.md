@@ -2,7 +2,7 @@
 
 HAMClockDX 是一款面向业余无线电爱好者的独立 Android 时钟应用。应用采用全屏横屏仪表盘，
 可显示 UTC 和本地时间、电台信息、空间天气数据及短波传播状态，使用 Kotlin 和 Jetpack Compose
-开发。当前版本为 `0.3.1`（`versionCode 4`）。
+开发。当前版本为 `0.3.2`（`versionCode 5`）。
 
 ## 功能特性
 
